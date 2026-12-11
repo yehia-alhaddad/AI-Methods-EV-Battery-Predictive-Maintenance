@@ -1,4 +1,10 @@
-# AI Methods — EV Battery Predictive Maintenance
+# EV Battery Predictive Maintenance (AI Methods)
 
-* Authored a predictive maintenance machine learning model in Python to estimate Electric Vehicle (EV) battery degradation based on charge cycles, age, and operational temperatures.
-* Benchmarked diverse algorithmic approaches — including Random Forest, Decision Trees, and Linear Regression — evaluating R² scores and MSE to optimize capacity loss predictions.
+Machine learning predictive maintenance model for electric vehicle batteries, developed for the AI Methods module (Group 13).
+
+## Contents
+- `Predictive Maintenance.py` — Python script for training and evaluating predictive maintenance models on battery telemetry.
+- `simulated_battery_data.csv` — Simulated EV battery dataset used for model training and testing.
+
+## Credits
+Developed as a group project (Group 13) for the AI Methods module.
